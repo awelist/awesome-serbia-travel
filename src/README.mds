@@ -1,41 +1,108 @@
-doc "Awesome Name" {
+doc "Awesome Serbia Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Serbia, covering official tourism portals, rail networks, regional heritage guides, national parks, and digital nomad options.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Serbia is a dynamic Southeastern European destination situated at the crossroads of Central and Southeast Europe, known for its vibrant river confluence capitals, fortress history, and mountain reserves. This list is intended for cultural explorers, music festival attendees, digital nomads, and road-trip travelers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, visa guidelines, and meteorological tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [National Tourism Organisation of Serbia (TOB / Serbia.travel)](https://www.serbia.travel/) - Official national travel guide featuring regional destination highlights, cultural itineraries, and festival guides.
+    | - [Ministry of Foreign Affairs - Visas](https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime) - Official consular portal for entry visa regulations, passport requirements, and diplomatic missions.
+    | - [RHMZ Weather (Republic Hydrometeorological Service of Serbia)](https://www.hidmet.gov.rs/index_eng.php) - Official national meteorological service providing weather forecasts, severe storm warnings, and climate tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating national railway networks, intercity trains, long-distance buses, and urban public transport.
+    |
+    | - [Srbija Voz (Serbian Railways)](https://srbvoz.rs/) - National passenger railway operator managing high-speed "Soko" trains (connecting Belgrade and Novi Sad) and intercity rail lines.
+    | - [BAS (Belgrade Central Bus Station)](https://bas.rs/en) - Major long-distance coach network connecting Belgrade with regional towns and international European destinations.
+    | - [Air Serbia](https://www.airserbia.com/) - National flag carrier operating international flights and regional connections through Belgrade Nikola Tesla Airport (BEG).
+  }
+
+  section "Destinations & Regions" {
+    section "Belgrade & Central Serbia" {
+      | - [Belgrade Tourist Organization (Tob.rs)](https://www.tob.rs/) - Official municipal visitor guide for exploring the Belgrade Fortress (Kalemegdan), bohemian Skadarlija, museums, and river confluence nightlife.
+      | - [GSP Belgrade Public Transport](https://www.gsp.co.rs/) - Official transit guide for navigating Belgrade's urban tram, trolleybus, and bus network.
+    }
+
+    section "Novi Sad & Vojvodina" {
+      | - [Novi Sad Tourism Organization (TONS)](https://www.novisad.travel/) - Official visitor guide for exploring the Petrovaradin Fortress, historic Dunavska street, and Danube river beaches.
+    }
+
+    section "Southern Serbia & Niš" {
+      | - [Niš Tourism Organization (TON)](https://www.visitnis.rs/) - Official regional portal for exploring Niš Fortress, the Skull Tower, and Roman archaeological heritage at Mediana.
+    }
+
+    section "Western Serbia & Mountain Reserves" {
+      | - [Tara National Park Official Portal](https://www.tara.np.gov.rs/) - Official administration guide for mountain hiking trails, Banjska Stena viewpoints, and brown bear conservation.
+      | - [Zlatibor Tourism Organization](https://zlatibor.org.rs/) - Regional visitor guide for alpine resorts, outdoor adventure parks, and the Gold Gondola ride.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers and remote professionals taking advantage of Serbia's digital nomad residence frameworks.
+    |
+    | - [Serbia Digital Nomad & Temporary Residency (Ministarstvo unutrašnjih poslova)](https://mup.gov.rs/) - Official government portal detailing temporary stay permits and tax incentives for remote professionals.
+    | - [ICT Hub Belgrade](https://icthub.rs/) - Leading innovation center, coworking space, and technology community hub located in central Belgrade.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contacts, medical assistance, and local safety rules.
+    |
+    | - [General Emergency Hotline (Police 192 / Fire 193 / Ambulance 194)](https://www.mup.gov.rs/) - Direct national emergency dispatch numbers operational across all municipalities.
+    | - [Mountain Rescue Service of Serbia (GSS)](https://gss.rs/) - Volunteer mountain rescue service providing emergency assistance in remote hiking and alpine regions.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-norway-travel](https://github.com/awelist/awesome-norway-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-philippines-travel](https://github.com/awelist/awesome-philippines-travel)
+    | - [awesome-poland-travel](https://github.com/awelist/awesome-poland-travel)
+    | - [awesome-portugal-travel](https://github.com/awelist/awesome-portugal-travel)
+    | - [awesome-romania-travel](https://github.com/awelist/awesome-romania-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +113,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
